@@ -2,7 +2,7 @@
 Platform.Xml.Serialization can be used alternative to the built-in C# XmlSerializer. The built-in serializer lacks many options which are implemented in this serializer.
 
 ## Attributes
-### There are four main attributes that define how a property is serialized
+### There are five main attributes that define how a property is serialized
 * Add **[XmlElement]** to properties that should be serialized als an Element  
 `<ThisIsAnElement>value here</ThisIsAnElement>`
 * Add **[XmlAttribute]** to properties that should be serialized as an Attribute  
@@ -10,6 +10,8 @@ Platform.Xml.Serialization can be used alternative to the built-in C# XmlSeriali
 * Add **[XmlTextAttribute]** to a property when it should be the inner value of an class.  
 `<MyClass>this is the innver value</MyClass>`
 * Add **[XmlExcludeAttribute]** to a property if it does not have to be serialized
+* **[XmlListElementAttribute]**  
+Need info for this attribute 
 
 ### These attributes can change the way how the property is serialized
 * **[XmlDateTimeFormat]**  
@@ -32,8 +34,6 @@ Need info for this attribute
 Need info for this attribute  
 * **[XmlDictionaryElementTypeAttribute]**  
 Need info for this attribute  
-* **[XmlListElementAttribute]**  
-Need info for this attribute 
 
 ##Serializing
 Make sure your objects are decorated with the correct attributes. Afterwards you can use the following code to serialize your object.
