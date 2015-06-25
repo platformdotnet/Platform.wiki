@@ -2,7 +2,7 @@
 Platform.Xml.Serialization can be used alternative to the built-in C# XmlSerializer. The built-in serializer lacks many options which are implemented in this serializer.
 
 ## Attributes
-### There are five main attributes that define how a property is serialized
+### There are six main attributes that define how a property is serialized
 * Add **[XmlElement]** to properties that should be serialized als an Element  
 `<ThisIsAnElement>value here</ThisIsAnElement>`
 * Add **[XmlAttribute]** to properties that should be serialized as an Attribute  
