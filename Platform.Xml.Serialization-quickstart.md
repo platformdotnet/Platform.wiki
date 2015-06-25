@@ -12,6 +12,9 @@ Platform.Xml.Serialization can be used alternative to the built-in C# XmlSeriali
 * Add **[XmlExcludeAttribute]** to a property if it does not have to be serialized
 * **[XmlListElementAttribute]**  
 Need info for this attribute 
+* **[XmlDictionaryElementTypeAttribute]**  
+Need info for this attribute  
+
 
 ### These attributes can change the way how the property is serialized
 * **[XmlDateTimeFormat]**  
@@ -31,8 +34,6 @@ Need info for this attribute
 * **[XmlVariableSubstitutionAttribute]**  
 Need info for this attribute  
 * **[XmlVerifyRuntimeTypeAttribute]**  
-Need info for this attribute  
-* **[XmlDictionaryElementTypeAttribute]**  
 Need info for this attribute  
 
 ##Serializing
